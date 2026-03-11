@@ -1,32 +1,70 @@
-<div align="center">
-  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=30,20,50&height=180&section=header&text=Beyza%20İren&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Robotik%20ve%20Yapay%20Zek%C3%A2%20M%C3%BChendis%20Aday%C4%B1&descSize=16&descAlignY=52" width="100%"/>
+# Hi there 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Robotik+ve+Yapay+Zek%C3%A2+%C3%96%C4%9Frencisi;Python+ve+C%2B%2B+Geli%C5%9Ftiricisi;Veri+Bilimi+ve+G%C3%B6m%C3%BCl%C3%BC+Sistemler+Merakl%C4%B1s%C4%B1" alt="Typing SVG" /></a>
+<!--
+**beyzairen50-rgb/beyzairen50-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=BeyzaIren&label=Profil%20G%C3%B6r%C3%BCnt%C3%BClenmesi&color=a78bfa&style=for-the-badge" alt="Profile Views" />
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...# 👋 Merhaba, Ben Dr. Murat Altun
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Akademisyen-0077B5?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  <img src="https://img.shields.io/badge/Araştırmacı-4CAF50?style=for-the-badge&logo=researchgate&logoColor=white" />
+  <img src="https://img.shields.io/badge/Geliştirici-212121?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-</div>
+---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+### 📝 Hakkımda
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" /> Hakkımda
+Akademik disiplini teknolojik inovasyonla birleştirerek veriye dayalı çözümler üretiyorum. Uzmanlık alanım olan **[Uzmanlık Alanınızı Buraya Yazın]** üzerine araştırmalar yürütürken, aynı zamanda açık kaynaklı projelere katkı sağlıyorum.
 
-Robotik ve Yapay Zekâ alanında kendimi geliştiren bir mühendis adayıyım. Akademik projelerimde özellikle otonom sistemler, makine öğrenmesi ve veri analizi üzerine yoğunlaşıyorum. Karmaşık problemleri Python ve C++ kullanarak çözmekten keyif alıyorum.
+- 🔭 **Güncel Proje:** Şu anda [Proje Adı] üzerinde çalışıyorum.
+- 🌱 **Öğrenim Yolculuğu:** Deep Learning ve Büyük Dil Modelleri (LLMs) ile ilgileniyorum.
+- 🎓 **Eğitim:** [Üniversite Adı] - [Bölüm/Doktora Alanı].
+- 💬 **İletişim:** Akademik iş birlikleri veya teknik sorular için bana ulaşabilirsiniz.
 
-```python
-class BeyzaIren:
-    def __init__(self):
-        self.status = "Üniversite Öğrencisi 🎓"
-        self.field = "Robotik ve Yapay Zekâ"
-        self.location = "Türkiye 🇹🇷"
-        
-        self.skills = {
-            "Programming": ["Python", "C++"],
-            "AI & Data": ["Machine Learning", "Data Analysis", "LLMs"],
-            "Engineering": ["Robotics", "Circuit Analysis", "Mechanics"]
-        }
-        
-        self.tools = ["VS Code", "Git", "Linux", "PyTorch"]
+---
+
+### 🛠️ Teknik Yetkinlikler
+
+| Kategori | Teknolojiler |
+| :--- | :--- |
+| **Programlama** | `Python`, `R`, `C++`, `SQL` |
+| **Veri Bilimi** | `Pandas`, `NumPy`, `Scikit-Learn`, `PyTorch` |
+| **Analiz & Görselleştirme** | `Matplotlib`, `Seaborn`, `Tableau`, `SPSS` |
+| **Araçlar & Yayın** | `Git`, `Docker`, `LaTeX`, `Jupyter` |
+
+---
+
+### 📊 GitHub İstatistiklerim
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=drmurataltun&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drmurataltun&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+### 📫 Bana Ulaşın
+
+<p align="left">
+<a href="mailto:eposta@adresiniz.com" target="blank"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://linkedin.com/in/kullaniciadi" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://scholar.google.com" target="blank"><img align="center" src="https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=drmurataltun&label=Profil%20Görüntüleme&color=0e75b6&style=flat" alt="drmurataltun" />
+</p>
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+
